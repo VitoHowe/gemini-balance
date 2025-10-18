@@ -10,6 +10,7 @@
 
 | 文档 | 适用人群 | 说明 |
 |------|---------|------|
+| **[API_QUICK_REFERENCE.md](./API_QUICK_REFERENCE.md)** | 所有开发者 | ⭐ API 快速参考，常用示例和工具函数 |
 | **[FRONTEND_INTEGRATION_GUIDE.md](./FRONTEND_INTEGRATION_GUIDE.md)** | 前端开发者 | 前端集成快速入门，包含 React/Vue 示例 |
 | **[FILES_API_USAGE_GUIDE.md](./FILES_API_USAGE_GUIDE.md)** | 后端开发者 | 文件上传功能使用指南，Python SDK 示例 |
 
@@ -17,7 +18,8 @@
 
 | 文档 | 说明 |
 |------|------|
-| **[CHAT_API_REFERENCE.md](./CHAT_API_REFERENCE.md)** | 对话 API 完整规范，详细说明如何使用上传的文件 |
+| **[OPENAI_COMPATIBLE_API.md](./OPENAI_COMPATIBLE_API.md)** | ⭐ OpenAI 兼容 API 完整文档，支持 OpenAI SDK |
+| **[CHAT_API_REFERENCE.md](./CHAT_API_REFERENCE.md)** | Gemini 对话 API 完整规范，详细说明如何使用上传的文件 |
 | **[FILES_API_REFERENCE.md](./FILES_API_REFERENCE.md)** | 文件上传 API 完整规范，包含所有接口详情 |
 
 ### 🔧 技术文档
@@ -33,15 +35,20 @@
 ### 场景 1: 我是前端开发者，想快速集成
 
 **推荐阅读顺序**:
-1. [FRONTEND_INTEGRATION_GUIDE.md](./FRONTEND_INTEGRATION_GUIDE.md) - 快速入门
-2. [CHAT_API_REFERENCE.md](./CHAT_API_REFERENCE.md) - 对话 API 详细说明
-3. [FILES_API_REFERENCE.md](./FILES_API_REFERENCE.md) - 文件上传 API 详细说明
+1. [API_QUICK_REFERENCE.md](./API_QUICK_REFERENCE.md) - ⭐ 快速查找常用 API
+2. [OPENAI_COMPATIBLE_API.md](./OPENAI_COMPATIBLE_API.md) - OpenAI 兼容 API（推荐）
+3. [FRONTEND_INTEGRATION_GUIDE.md](./FRONTEND_INTEGRATION_GUIDE.md) - 完整集成指南
+4. [CHAT_API_REFERENCE.md](./CHAT_API_REFERENCE.md) - Gemini 原生 API
 
 **关键功能**:
+- ✅ OpenAI 兼容 API（可直接使用 OpenAI SDK）
 - ✅ 文件上传（两步流程）
 - ✅ 文本对话
 - ✅ 流式对话
 - ✅ 多模态对话（文件+文本）
+- ✅ 图片生成
+- ✅ 文本嵌入
+- ✅ 语音合成
 
 ### 场景 2: 我是后端开发者，使用 Python SDK
 
@@ -259,11 +266,13 @@ print(response.text)
 ## 📝 文档更新日志
 
 ### 2025-10-19
-- ✅ 新增 `CHAT_API_REFERENCE.md` - 对话 API 完整规范
-- ✅ 新增 `FRONTEND_INTEGRATION_GUIDE.md` - 前端集成指南
+- ✅ 新增 `API_QUICK_REFERENCE.md` - API 快速参考（含工具函数）
+- ✅ 新增 `OPENAI_COMPATIBLE_API.md` - OpenAI 兼容 API 完整文档
+- ✅ 新增 `CHAT_API_REFERENCE.md` - Gemini 对话 API 完整规范
 - ✅ 新增 `FILES_API_REFERENCE.md` - 文件 API 完整规范
 - ✅ 新增 `FILES_API_TECHNICAL_DETAILS.md` - 技术实现详解
 - ✅ 新增 `FILES_API_USAGE_GUIDE.md` - 文件功能使用指南
+- ✅ 新增 `FRONTEND_INTEGRATION_GUIDE.md` - 前端集成指南
 - ✅ 新增 `README.md` - 文档中心导航
 
 ---
